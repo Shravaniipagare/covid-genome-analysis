@@ -1,0 +1,12 @@
+# SARS-CoV-2 Genome GC Content Analysis
+Sliding window GC content analysis of the SARS-CoV-2 reference genome (NC_045512)
+using Biopython and NCBI Entrez.
+
+**Tools:** Python, Biopython, Pandas, Matplotlib, NCBI Entrez
+**Dataset:** SARS-CoV-2 reference genome (GenBank: NC_045512)
+
+## What this does
+- Fetches the complete genome from NCBI
+- Computes GC content across 1000bp sliding windows
+- Plots GC variation across the 30kb genome
+- Outputs nucleotide frequency table as CSV
